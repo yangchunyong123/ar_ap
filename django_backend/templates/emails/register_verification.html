@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>注册验证码</title>
+    <style>
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #1890ff;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1890ff;
+            margin-bottom: 10px;
+        }
+        .title {
+            font-size: 20px;
+            color: #333;
+            margin: 0;
+        }
+        .content {
+            margin-bottom: 30px;
+        }
+        .greeting {
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+        .code-section {
+            background-color: #f8f9fa;
+            border: 2px dashed #1890ff;
+            border-radius: 6px;
+            padding: 20px;
+            text-align: center;
+            margin: 20px 0;
+        }
+        .code {
+            font-size: 32px;
+            font-weight: bold;
+            color: #1890ff;
+            letter-spacing: 4px;
+            margin: 10px 0;
+            font-family: 'Courier New', monospace;
+        }
+        .code-note {
+            font-size: 14px;
+            color: #666;
+            margin-top: 10px;
+        }
+        .warning {
+            background-color: #fff2e8;
+            border-left: 4px solid #fa8c16;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .warning-title {
+            font-weight: bold;
+            color: #fa8c16;
+            margin-bottom: 5px;
+        }
+        .footer {
+            border-top: 1px solid #e8e8e8;
+            padding-top: 20px;
+            text-align: center;
+            font-size: 12px;
+            color: #999;
+        }
+        .contact {
+            margin-top: 15px;
+        }
+        .contact a {
+            color: #1890ff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">系统平台</div>
+            <h1 class="title">邮箱验证码</h1>
+        </div>
+        
+        <div class="content">
+            <div class="greeting">
+                您好！
+            </div>
+            
+            <p>感谢您注册我们的平台！为了确保您的邮箱地址有效，请使用以下验证码完成注册：</p>
+            
+            <div class="code-section">
+                <div>您的验证码是：</div>
+                <div class="code">{{ code }}</div>
+                <div class="code-note">验证码有效期：{{ expire_minutes }} 分钟</div>
+            </div>
+            
+            <div class="warning">
+                <div class="warning-title">安全提醒：</div>
+                <ul style="margin: 5px 0; padding-left: 20px;">
+                    <li>请勿将验证码泄露给他人</li>
+                    <li>我们不会通过电话或短信索要验证码</li>
+                    <li>如果您没有进行注册操作，请忽略此邮件</li>
+                </ul>
+            </div>
+            
+            <p>如果您在使用过程中遇到任何问题，请随时联系我们的客服团队。</p>
+        </div>
+        
+        <div class="footer">
+            <p>此邮件由系统自动发送，请勿直接回复。</p>
+            <div class="contact">
+                如有疑问，请联系客服：
+                <a href="mailto:support@example.com">support@example.com</a>
+            </div>
+            <p style="margin-top: 15px;">
+                © 2024 系统平台. 保留所有权利。
+            </p>
+        </div>
+    </div>
+</body>
+</html>

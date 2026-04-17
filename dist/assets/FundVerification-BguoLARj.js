@@ -1,0 +1,1 @@
+import{_ as o,b as t,c,d as n,f as r}from"./index-5S2NPI--.js";const s={class:"fund-verification"},a={__name:"FundVerification",setup(_){return(i,d)=>{const e=n("router-view");return r(),t("div",s,[c(e)])}}},f=o(a,[["__scopeId","data-v-0b979c05"]]);export{f as default};
